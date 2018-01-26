@@ -308,7 +308,8 @@ The following list defines the 5GTANGO-specific MIME types.
 | 5GTANGO test result package                    | `application/vnd.5gtango.package.trp`  |
 | 5GTANGO reference file                         | `application/vnd.5gtango.ref`          |
 | 5GTANGO network service descriptor             | `application/vnd.5gtango.nsd`          |
-| 5GTANGO virtual network function descriptor    | `application/vnd.5gtango.nsd`          |
+| 5GTANGO virtual network function descriptor    | `application/vnd.5gtango.vnfd`         |
+| 5GTANGO test descriptor                        | `application/vnd.5gtango.tstd`         |
 | ... to be continued ...                        | `application/vnd.5gtango.XXX`          |
 
 They follow the convention to prefix vendor defined subtypes with `vnd.` (see [here](https://en.wikipedia.org/wiki/Media_type)).
