@@ -331,11 +331,11 @@ The following list defines possible tags to create package layers. It is just a 
 
 ### Example Packages
 
-[`TODO Manuel: Example packages are work in progress and will be available in the next weeks.`](https://github.com/sonata-nfv/tng-schema)
+* [Example packages in tng-schema repository](https://github.com/sonata-nfv/tng-schema/tree/master/package-specification/examples)
 
 ### Schemas
 
-[`TODO Manuel: The actual schema definition is work in progress and will be available in the next weeks.`](https://github.com/sonata-nfv/tng-schema)
+* [Package schemas in tng-schema repository](https://github.com/sonata-nfv/tng-schema/tree/master/package-specification)
 
 
 ### Packaging Tools/Services
