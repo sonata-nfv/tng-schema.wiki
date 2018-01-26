@@ -266,6 +266,7 @@ Tags are entirely optional and will help to filter files for different target pl
 Example: HTTP reference to a disk image (`ubuntu_xenial.ref`)
 ```yaml
 ---
+descriptor_version: "0.9"
 name: "ubuntu"
 vendor: "Cononical"
 version: "16.04"
@@ -280,6 +281,7 @@ password: "password"                    # (optional)
 Example: Reference to another 5GTANGO package that is stored in a 5GTANGO catalog (`de.upb.my-vnf-package.2.3.tgo`)
 ```yaml
 ---
+descriptor_version: "0.9"
 name: "my-vnf-package"
 vendor: "de.upb"
 version: "2.3"
