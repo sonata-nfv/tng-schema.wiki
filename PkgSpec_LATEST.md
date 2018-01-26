@@ -300,6 +300,7 @@ The following list defines the 5GTANGO-specific MIME types.
 | 5GTANGO network function package               | `application/vnd.5gtango.package.vnfp` |
 | 5GTANGO test definition package                | `application/vnd.5gtango.package.tdp`  |
 | 5GTANGO test result package                    | `application/vnd.5gtango.package.trp`  |
+| 5GTANGO reference file                         | `application/vnd.5gtango.ref`          |
 | 5GTANGO network service descriptor             | `application/vnd.5gtango.nsd`          |
 | 5GTANGO virtual network function descriptor    | `application/vnd.5gtango.nsd`          |
 | ... to be continued ...                        | `application/vnd.5gtango.XXX`          |
