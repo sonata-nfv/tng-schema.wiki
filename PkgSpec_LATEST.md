@@ -131,6 +131,7 @@ Content-Type: application/vnd.5gtango.napd                 #(block_1 mandatory f
 .
 ```
 
+* Additional `Entry-*` fields: Based on [ETSI SOL004 V2.3.1](https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=50617) Section 4.3.2, 4.3.3, 4.3.4, 4.3.5, and 4.3.6.
 * Name: The relative path (from package root) to the file.
 * Content type: The type of the file described. This type is a MIME type complying with the type/subtype structure. Vendor defined subtypes SHOULD start as usual with the string `vnd.`.
 
