@@ -323,8 +323,8 @@ The following list defines possible tags to create package layers. It is just a 
 | 5GTANGO specific files          | `eu.5gtango`         |
 | SONATA-NFV specific files       | `eu.sonata`          |
 | OSM specific files              | `etsi.osm`           |
-| OSM specific files              | `lf.onap`            |
-| OSM specific files              | `fokus.openbaton`    |
+| ONAP specific files             | `lf.onap`            |
+| OpenBaton specific files        | `fokus.openbaton`    |
 
 
 ## References
