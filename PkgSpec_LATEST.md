@@ -204,7 +204,7 @@ The `NAPD.yaml` file uses YAML and its schema is defined in the [tng-schema](htt
 Minimal example:
 ```yaml
 ---
-descriptor_version: "0.9"                            # will be 1.0 on first release
+descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/package-specification/napd-schema.yml"
 
 vendor: "eu.5gtango"
 name: "example-package"
@@ -218,7 +218,7 @@ release_data_time: "2017.01.01T10:00+03:00"          # IETF RFC3339
 Complex example:
 ```yaml
 ---
-descriptor_version: "0.9"                            # will be 1.0 on first release
+descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/package-specification/napd-schema.yml"
 
 vendor: "eu.5gtango"
 name: "example-package"
@@ -267,7 +267,7 @@ Tags are entirely optional and will help to filter files for different target pl
 Example: HTTP reference to a disk image (`ubuntu_xenial.ref`)
 ```yaml
 ---
-descriptor_version: "0.9"
+descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/package-specification/ref-schema.yml"
 name: "ubuntu"
 vendor: "Cononical"
 version: "16.04"
@@ -282,7 +282,7 @@ password: "password"                    # (optional)
 Example: Reference to another 5GTANGO package that is stored in a 5GTANGO catalog (`de.upb.my-vnf-package.2.3.tgo`)
 ```yaml
 ---
-descriptor_version: "0.9"
+descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/package-specification/ref-schema.yml"
 name: "my-vnf-package"
 vendor: "de.upb"
 version: "2.3"
