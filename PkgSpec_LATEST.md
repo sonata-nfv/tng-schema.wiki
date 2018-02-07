@@ -17,7 +17,7 @@ The following figure shows the general package concept as described in D2.2.
 
 5GTANGO packages can contain single VNFs, complex network services, or test results only. This is a major difference to SONATA packages, but aligns them more with the view of ETSI, OSM, ONAP, or OpenBaton.
 
-### Layering
+### Layering (aka. tagging)
 
 5GTANGO packages can contain different flavors of descriptors/artifacts for the same service, e.g., one NSD for 5GTANGO SP and one for OSM. This allows us to target different platforms with the same package and bypasses problems that occur if you try to automatically translate descriptors. We call this concept *layering*. Each *layer* is identified by one or more *tags*.
 
