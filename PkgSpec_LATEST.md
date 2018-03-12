@@ -279,7 +279,7 @@ username: "username"                    # (optional)
 password: "password"                    # (optional)
 ```
 
-Example: Reference to another 5GTANGO package that is stored in a 5GTANGO catalog (`de.upb.my-vnf-package.2.3.tgo`)
+Example: Reference to another 5GTANGO package that is stored in a 5GTANGO catalog (`de.upb.my-vnf-package.2.3.tng`)
 ```yaml
 ---
 descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/package-specification/ref-schema.yml"
