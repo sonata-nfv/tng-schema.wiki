@@ -160,7 +160,7 @@ Example:
 vnf_product_name: vIDS-1-0-0                           #(= 5GTANGO name, UTF-8 string)
 vnf_provider_id: UPB                                   #(= 5GTANGO vendor, UTF-8 string)
 vnf_package_version: 1.0                               #(= 5GTANGO version, digits separated by dots)
-vnf_release_data_time: 2017.01.01T10:00+03:00          #(IETF RFC 3339)
+vnf_release_date_time: 2017.01.01T10:00+03:00          #(IETF RFC 3339)
 
 Source: Definitions/mynsd.yaml
 Algorithm: SHA-256
@@ -178,7 +178,7 @@ Network service package:
 ns_product_name: myNS                                 #(= 5GTANGO name, UTF-8 string)
 ns_provider_id: UPB                                   #(= 5GTANGO vendor, UTF-8 string)
 ns_package_version: 1.0                               #(= 5GTANGO version, digits separated by dots)
-ns_release_data_time: 2017.01.01T10:00+03:00          #(IETF RFC 3339)
+ns_release_date_time: 2017.01.01T10:00+03:00          #(IETF RFC 3339)
 ```
 
 Test package:
@@ -186,7 +186,7 @@ Test package:
 test_product_name: firewall-test                        #(= 5GTANGO name, UTF-8 string)
 test_provider_id: UPB                                   #(= 5GTANGO vendor, UTF-8 string)
 test_package_version: 1.0                               #(= 5GTANGO version, digits separated by dots)
-test_release_data_time: 2017.01.01T10:00+03:00          #(IETF RFC 3339)
+test_release_date_time: 2017.01.01T10:00+03:00          #(IETF RFC 3339)
 ```
 
 #### File: `NAPD.yaml` (NFV Advanced Package Descriptor)
@@ -211,7 +211,7 @@ name: "example-package"
 version: "0.1.1"
 package_type: "application/vnd.5gtango.package.nsp"  # MIME type of package, e.g., nsp, vnsp, tdp, trp
 maintainer: "Manuel Peuster, Paderborn University"
-release_data_time: "2017.01.01T10:00+03:00"          # IETF RFC3339
+release_date_time: "2017.01.01T10:00+03:00"          # IETF RFC3339
 ```
 
 
@@ -225,7 +225,7 @@ name: "example-package"
 version: "0.1.1"
 package_type: "application/vnd.5gtango.package.nsp"  # MIME type of package, e.g., nsp, vnfp, tdp, trp
 maintainer: "Manuel Peuster, Paderborn University"
-release_data_time: "2017.01.01T10:00+03:00"          # IETF RFC3339
+release_date_time: "2017.01.01T10:00+03:00"          # IETF RFC3339
 description: "This is an example 5GTANGO package."   # (optional)
 logo: "icons/upb_logo.png"                           # (optional) path to logo file (PNG or JPEG)
 
