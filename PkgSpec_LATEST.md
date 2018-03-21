@@ -301,11 +301,13 @@ The following list defines the 5GTANGO-specific MIME types.
 
 | Name                                           | MIME                                   |
 |------------------------------------------------|----------------------------------------|
-| 5GTANGO NFV advanced package descriptor (NAPD) | `application/vnd.5gtango.napd`         |
+| CSAR package                                   | `application/vnd.tosca.package`        |
+| ETSI package                                   | `application/vnd.etsi.package`         |
 | 5GTANGO network service package                | `application/vnd.5gtango.package.nsp`  |
 | 5GTANGO network function package               | `application/vnd.5gtango.package.vnfp` |
 | 5GTANGO test definition package                | `application/vnd.5gtango.package.tdp`  |
 | 5GTANGO test result package                    | `application/vnd.5gtango.package.trp`  |
+| 5GTANGO NFV advanced package descriptor (NAPD) | `application/vnd.5gtango.napd`         |
 | 5GTANGO reference file                         | `application/vnd.5gtango.ref`          |
 | 5GTANGO network service descriptor             | `application/vnd.5gtango.nsd`          |
 | 5GTANGO virtual network function descriptor    | `application/vnd.5gtango.vnfd`         |
