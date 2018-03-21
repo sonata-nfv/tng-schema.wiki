@@ -302,7 +302,9 @@ The following list defines the 5GTANGO-specific MIME types.
 | Name                                           | MIME                                   |
 |------------------------------------------------|----------------------------------------|
 | CSAR package                                   | `application/vnd.tosca.package`        |
-| ETSI package                                   | `application/vnd.etsi.package`         |
+| ETSI package (VNF)                             | `application/vnd.etsi.package.vnfp`     |
+| ETSI package (NS)                              | `application/vnd.etsi.package.nsp`     |
+| ETSI package (Test)                            | `application/vnd.etsi.package.tdp`     |
 | 5GTANGO network service package                | `application/vnd.5gtango.package.nsp`  |
 | 5GTANGO network function package               | `application/vnd.5gtango.package.vnfp` |
 | 5GTANGO test definition package                | `application/vnd.5gtango.package.tdp`  |
