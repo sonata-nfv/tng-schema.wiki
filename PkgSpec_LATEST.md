@@ -314,7 +314,9 @@ The following list defines the 5GTANGO-specific MIME types.
 | 5GTANGO network service descriptor             | `application/vnd.5gtango.nsd`          |
 | 5GTANGO virtual network function descriptor    | `application/vnd.5gtango.vnfd`         |
 | 5GTANGO test descriptor                        | `application/vnd.5gtango.tstd`         |
-| ... to be continued ...                        | `application/vnd.5gtango.XXX`          |
+| OSM network service descriptor                 | `application/vnd.etsi.osm.nsd`         |
+| OSM virtual network function descriptor        | `application/vnd.etsi.osm.vnfd`        |
+| ... to be continued ...                        | `application/vnd.YYY.XXX`              |
 
 They follow the convention to prefix vendor defined subtypes with `vnd.` (see [here](https://en.wikipedia.org/wiki/Media_type)).
 
