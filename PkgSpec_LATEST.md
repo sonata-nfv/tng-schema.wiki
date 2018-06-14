@@ -345,7 +345,8 @@ The following list defines possible tags to create package layers. It is just a 
 
 
 ### Packaging Tools/Services
-[`TODO Manuel: The packaging tool is work in Progress and will be developed in the next months.`](https://github.com/sonata-nfv/tng-sdk-package)
+
+* [5GTANGO SDK packaging tool: `tng-sdk-package`](https://github.com/sonata-nfv/tng-sdk-package)
 
 ### Standards
 
