@@ -10,6 +10,30 @@ This is the kind of information we need to update the descriptor models.
 
 ---
 
-## Example 1 (Author)
+## Example 1 (Manuel)
+
+According to K8s [docu](https://kubernetes.io/docs/concepts/services-networking/service/), a K8s service is described as follows:
+
+```
+kind: Service
+apiVersion: v1
+metadata:
+  name: my-service
+spec:
+  selector:
+    app: MyApp
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 9376
+```
+
+### Field of interest
+
+* `app` -> how does this map to Containerimages to be used?
+* `prots` (and subsections)
+
 ## Example 2 (Author)
+...
 ## Example N (Author)
+...
