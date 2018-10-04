@@ -28,7 +28,7 @@ spec:
     targetPort: 9376
 ```
 
-### Field of interest
+### Field(s) of interest for our CNF-enabled VNFDs:
 
 * `app` -> how does this map to Containerimages to be used?
 * `prots` (and subsections)
