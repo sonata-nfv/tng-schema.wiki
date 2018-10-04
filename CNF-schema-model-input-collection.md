@@ -4,6 +4,8 @@ We aim to follow a very pragmatic approach here, so we (the SDK/schema guys, spe
 
 You should ask the question: **"What do I need to tell the 5GTANGO SP, to be able to deploy my CNF?"**
 
+This is the kind of information we need to update the descriptor models.
+
 (please just put your informal contributions into this page, we will then process and consolidate it)
 
 ---
