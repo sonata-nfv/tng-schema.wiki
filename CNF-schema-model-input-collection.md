@@ -362,6 +362,7 @@ YWRtaW4=
 $ echo -n '1f2d1e2e67df' | base64
 MWYyZDFlMmU2N2Rm
 ```
+`[José] Just a note here: we should find a better way of scripting user names and passwords, since Base64 is bi-directional and allows for the decoding of them... do you agree?`
 
 It is linked to the container via:
 ```yaml
