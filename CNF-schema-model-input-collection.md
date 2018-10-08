@@ -137,5 +137,39 @@ Notes:
 * The port required by the developer is only exposed internally to the cluster. 
 * The mapping between the `service` (Networking part) and the `deployment` (Containers) to indicate where to send the traffic is made by the labels in service.spec.selector and deployment.spec.template.metadata.labels
 
+## Example 2 (Felipe)
+Limiting the CPU and memory and storage of the PODs in the cluster. Based on [k8s docu](https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/) we can define the container with the following information:
+
+In this example the POD will have 2 containers (database and wordpress) Each one limited in CPU, memory and storage.
+
+```yaml
+spec:
+  containers:
+  - name: db
+    image: mysql
+    env:
+    - name: MYSQL_ROOT_PASSWORD
+      value: "password"
+    resources:
+      requests:
+        memory: "64Mi"
+        cpu: "250m"
+        ephemeral-storage: "2Gi"
+      limits:
+        memory: "128Mi"
+        cpu: "500m"
+        ephemeral-storage: "4Gi"
+  - name: wp
+    image: wordpress
+    resources:
+      requests:
+        memory: "64Mi"
+        cpu: "250m"
+        ephemeral-storage: "1Gi"
+      limits:
+        memory: "128Mi"
+        cpu: "500m"
+        ephemeral-storage: "3Gi"
+```
 ## Example N (Author)
 ...
