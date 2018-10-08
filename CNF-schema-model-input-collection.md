@@ -341,10 +341,43 @@ spec:
               key: SPECIAL_TYPE
 ```
 
+Secrets from [kubernetes docu](https://kubernetes.io/docs/concepts/configuration/secret/) can be configured like:
 
+```yaml
+apiVersion: v1
+kind: Secret
+metadata:
+  name: mysecret
+data:
+  username: YWRtaW4=
+  password: MWYyZDFlMmU2N2Rm
+type: Opaque
+```
 
+where real username and password are hidden using base64 algorithm like:
 
+```bash
+$ echo -n 'admin' | base64
+YWRtaW4=
+$ echo -n '1f2d1e2e67df' | base64
+MWYyZDFlMmU2N2Rm
+```
 
+It is linked to the container via:
+```yaml
+spec:
+  containers:
+  - name: mypod
+    image: redis
+    volumeMounts:
+    - name: foo
+      mountPath: "/etc/foo"
+      readOnly: true
+  volumes:
+  - name: foo
+    secret:
+      secretName: mysecret
+```
 
 ## Example N (Author)
 ...
