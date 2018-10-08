@@ -244,6 +244,107 @@ readinessProbe:
   initialDelaySeconds: 5
   periodSeconds: 5
 ```
+## Example 5 (Felipe)
+Include configuration / licenses files (Templates that can be rendered by FSM or configuration files directly) or variables / secrets (Passed by the orchestrator)
+
+We have several ways to mount a config 
+
+Usage of files from [kubernetes docu](https://kubernetes.io/docs/tutorials/configuration/) configuring a redis container
+
+We have the data file called redis-config
+```yaml
+apiVersion: v1
+data:
+  redis-config: |
+    maxmemory 2mb
+    maxmemory-policy allkeys-lru
+kind: ConfigMap
+metadata:
+  name: example-redis-config
+```
+
+Linking to the container:
+```yaml
+spec:
+  containers:
+  - name: redis
+    image: kubernetes/redis:v1
+    env:
+    - name: MASTER
+      value: "true"
+    ports:
+    - containerPort: 6379
+    resources:
+      limits:
+        cpu: "0.1"
+    volumeMounts:
+    - mountPath: /redis-master-data
+      name: data
+    - mountPath: /redis-master
+      name: config
+  volumes:
+    - name: data
+      emptyDir: {}
+    - name: config
+      configMap:
+        name: example-redis-config
+        items:
+        - key: redis-config
+          path: redis.conf
+```
+
+Usage of variables, from [kubernetes docu](https://kubernetes.io/docs/tasks/configure-pod-container/configure-pod-configmap/#define-container-environment-variables-using-configmap-data) to configure the service inside the container. 
+
+The following config map will have 2 environment variables
+
+```yaml
+   apiVersion: v1
+   kind: ConfigMap
+   metadata:
+     name: special-config
+     namespace: default
+   data:
+     SPECIAL_LEVEL: very
+     SPECIAL_TYPE: charm
+```
+To use all environment variables then the deployment should have:
+
+```yaml
+   spec:
+     containers:
+       - name: test-container
+         image: k8s.gcr.io/busybox
+         command: [ "/bin/sh", "-c", "env" ]
+         envFrom:
+         - configMapRef:
+             name: special-config
+```
+
+or to specify directly wich environment variable is going to be used then:
+
+```yaml
+spec:
+  containers:
+    - name: test-container
+      image: k8s.gcr.io/busybox
+      command: [ "/bin/sh", "-c", "echo $(SPECIAL_LEVEL_KEY) $(SPECIAL_TYPE_KEY)" ]
+      env:
+        - name: SPECIAL_LEVEL_KEY
+          valueFrom:
+            configMapKeyRef:
+              name: special-config
+              key: SPECIAL_LEVEL
+        - name: SPECIAL_TYPE_KEY
+          valueFrom:
+            configMapKeyRef:
+              name: special-config
+              key: SPECIAL_TYPE
+```
+
+
+
+
+
 
 ## Example N (Author)
 ...
