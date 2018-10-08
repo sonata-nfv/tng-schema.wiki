@@ -33,7 +33,109 @@ spec:
 * `app` -> how does this map to Containerimages to be used?
 * `prots` (and subsections)
 
-## Example 2 (Author)
-...
+## Example 2 (Felipe)
+Simplest case 1 POD 1 container no replicas, 1 port exposed
+
+This is the most basic deployment in kubernetes triggered by the command: `kubectl run nginx --image nginx --expose --port 80`. Note that we only pass the name of the deployment, the name of the image and the port that we want to expose.
+
+```yaml
+apiVersion: extensions/v1beta1
+kind: Deployment
+metadata:
+  annotations:
+    deployment.kubernetes.io/revision: "1"
+  creationTimestamp: 2018-10-07T14:41:22Z
+  generation: 1
+  labels:
+    run: nginx
+  name: nginx
+  namespace: default
+  resourceVersion: "2014536"
+  selfLink: /apis/extensions/v1beta1/namespaces/default/deployments/nginx
+  uid: 0f6b225c-ca3f-11e8-9b53-fa163e45ea1b
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  revisionHistoryLimit: 2
+  selector:
+    matchLabels:
+      run: nginx
+  strategy:
+    rollingUpdate:
+      maxSurge: 25%
+      maxUnavailable: 25%
+    type: RollingUpdate
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        run: nginx
+    spec:
+      containers:
+      - image: nginx
+        imagePullPolicy: Always
+        name: nginx
+        ports:
+        - containerPort: 80
+          protocol: TCP
+        resources: {}
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+      dnsPolicy: ClusterFirst
+      restartPolicy: Always
+      schedulerName: default-scheduler
+      securityContext: {}
+      terminationGracePeriodSeconds: 30
+status:
+  availableReplicas: 1
+  conditions:
+  - lastTransitionTime: 2018-10-07T14:41:46Z
+    lastUpdateTime: 2018-10-07T14:41:46Z
+    message: Deployment has minimum availability.
+    reason: MinimumReplicasAvailable
+    status: "True"
+    type: Available
+  - lastTransitionTime: 2018-10-07T14:41:22Z
+    lastUpdateTime: 2018-10-07T14:41:46Z
+    message: ReplicaSet "nginx-6f858d4d45" has successfully progressed.
+    reason: NewReplicaSetAvailable
+    status: "True"
+    type: Progressing
+  observedGeneration: 1
+  readyReplicas: 1
+  replicas: 1
+  updatedReplicas: 1
+```
+
+Service:
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: 2018-10-07T14:41:23Z
+  name: nginx
+  namespace: default
+  resourceVersion: "2014485"
+  selfLink: /api/v1/namespaces/default/services/nginx
+  uid: 0fd5845a-ca3f-11e8-9b53-fa163e45ea1b
+spec:
+  clusterIP: 10.100.201.131
+  ports:
+  - port: 80
+    protocol: TCP
+    targetPort: 80
+  selector:
+    run: nginx
+  sessionAffinity: None
+  type: ClusterIP
+status:
+  loadBalancer: {}
+```
+
+Notes:
+* In this example, the developer only provides the name of the service, image name and ports to be exposed.
+* The port required by the developer is only exposed internally to the cluster. 
+* The mapping between the `service` (Networking part) and the `deployment` (Containers) to indicate where to send the traffic is made by the labels in service.spec.selector and deployment.spec.template.metadata.labels
+
 ## Example N (Author)
 ...
