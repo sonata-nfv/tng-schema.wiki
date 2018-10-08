@@ -137,10 +137,10 @@ Notes:
 * The port required by the developer is only exposed internally to the cluster. 
 * The mapping between the `service` (Networking part) and the `deployment` (Containers) to indicate where to send the traffic is made by the labels in service.spec.selector and deployment.spec.template.metadata.labels
 
-## Example 2 (Felipe)
+## Example 3 (Felipe)
 Limiting the CPU and memory and storage of the PODs in the cluster. Based on [k8s docu](https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/) we can define the container with the following information:
 
-In this example the POD will have 2 containers (database and wordpress) Each one limited in CPU, memory and storage.
+In this example, the POD will have 2 containers (database and WordPress) Each one limited in CPU, memory and storage.
 
 ```yaml
 spec:
@@ -171,5 +171,79 @@ spec:
         cpu: "500m"
         ephemeral-storage: "3Gi"
 ```
+
+## Example 4 (Felipe)
+Adding Liveness and Readiness Probes to the POD
+
+Liveness probe via file
+```yaml
+spec:
+  containers:
+  - name: liveness
+    image: k8s.gcr.io/busybox
+    args:
+    - /bin/sh
+    - -c
+    - touch /tmp/healthy; sleep 30; rm -rf /tmp/healthy; sleep 600
+    livenessProbe:
+      exec:
+        command:
+        - cat
+        - /tmp/healthy
+      initialDelaySeconds: 5
+      periodSeconds: 5
+```
+
+Liveness probe via HTTP:
+```yaml
+spec:
+  containers:
+  - name: liveness
+    image: k8s.gcr.io/liveness
+    args:
+    - /server
+    livenessProbe:
+      httpGet:
+        path: /healthz
+        port: 8080
+        httpHeaders:
+        - name: X-Custom-Header
+          value: Awesome
+      initialDelaySeconds: 3
+      periodSeconds: 3
+```
+
+Liveness probe via socket
+```yaml
+spec:
+  containers:
+  - name: goproxy
+    image: k8s.gcr.io/goproxy:0.1
+    ports:
+    - containerPort: 8080
+    readinessProbe:
+      tcpSocket:
+        port: 8080
+      initialDelaySeconds: 5
+      periodSeconds: 10
+    livenessProbe:
+      tcpSocket:
+        port: 8080
+      initialDelaySeconds: 15
+      periodSeconds: 20
+```
+
+For readiness is similar than liveness. The advantage of readiness is to not include in the load balancer of the service the pod to not send traffic when it is not available:
+
+```yaml
+readinessProbe:
+  exec:
+    command:
+    - cat
+    - /tmp/healthy
+  initialDelaySeconds: 5
+  periodSeconds: 5
+```
+
 ## Example N (Author)
 ...
