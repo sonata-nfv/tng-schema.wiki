@@ -27,7 +27,7 @@ cloudnative_deployment_units:
     # Manuel: Lets have this generic (optional) dict of parameters to pass
     # additional info to K8s (if needed). The content of this dict is not
     # fixed by any schema.
-    parameters:                 # (optional)
+    parameter:                 # (optional)
         k8s_deployment:
             key1: value2
         k8s_service:
