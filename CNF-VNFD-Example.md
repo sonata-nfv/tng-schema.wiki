@@ -12,9 +12,9 @@ author: "Felipe Vincens and Manuel Peuster"
 description: "Our first CNF VNFD for K8s deployment of an Nginx."
 
 
-# Manuel: Have "cloud_deployment_units"
+# Manuel: Have "cloudnative_deployment_units"
 # instead of our normal "virtual_deployment_units"
-cloud_deployment_units:
+cloudnative_deployment_units:
   - id: "cdu01"
     deployment:
         kind: Deployment
