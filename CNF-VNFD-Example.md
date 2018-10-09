@@ -8,7 +8,7 @@ descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/mast
 vendor: "eu.5gtango"
 name: "cnf-nginx-vnf"
 version: "0.1"
-author: "Felipe Vincens and Manuel Peuster"
+author: "Felipe Vicens and Manuel Peuster"
 description: "Our first CNF VNFD for K8s deployment of an Nginx."
 
 
