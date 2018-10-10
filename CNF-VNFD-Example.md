@@ -1,5 +1,7 @@
 This is an example of a VNFD which describes a CNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. It completes our [CNF examples](https://github.com/sonata-nfv/tng-schema/wiki/CNF-schema-model-input-collection).
 
+@mpeuster: minor thing, use `parameters` (plural), to be consistent...
+
 
 ```yaml
 
