@@ -1,5 +1,4 @@
-This is an example of a VNFD which describes a CNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. It completes our [CNF examples](https://github.com/sonata-nfv/tng-schema/wiki/CNF-schema-model-input-collection).
-
+This is an example of a VNFD which describes a CNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. PNF and CNNF schemas are currently developed in [Issue 79](https://github.com/sonata-nfv/tng-schema/issues/79).
 
 ```yaml
 
