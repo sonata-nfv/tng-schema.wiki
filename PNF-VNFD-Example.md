@@ -85,7 +85,23 @@ virtual_links:
 
 ### 6.6 Information elements related to the PNFD
 
+PNF:
 
+| Attribute | Qualifier | Cardinality | Content | Description |
+|-------|----------|----------|-------------|--------------------------------------------|
+| pnfdId | M | 1 | Identifier | Identifier of this Pnfd information element. It uniquely identifies the PNFD.|
+| provider | M | 1 | String | Identifies the provider of the PNFD.|
+| version | M | 1 | Version Identifies the version of the PNFD.|
+| pnfExtCp | M | 1..N | PnfExtCpd | Specifies the characteristics of one or more connection points where to connect the PNF to a VL. See clause 6.6.4.|
+
+CP:
+
+| Attribute | Qualifier | Cardinality | Content | Description |
+|-------|----------|----------|-------------|--------------------------------------------|
+| cpdId | M | 1 | Identifier | Identifier of this Cpd information element.|
+| layerProtocol | M | 1..N | Enum | Identifies a protocol that the connection points corresponding to the CPD support for connectivity purposes (e.g. Ethernet, MPLS, ODU2, IPV4, IPV6, Pseudo-Wire, etc.). |
+| cpRole | M | 0..1 | String | Identifies the role of the connection points corresponding to the CPD in the context of the traffic flow patterns in the VNF, PNF or NS. For example an NS with a tree flow pattern within the NS will have legal cpRoles of ROOT and LEAF.|
+| description | M | 0..1 | String | Provides human-readable information on the purpose of the connection point (e.g. connection point for control plane traffic).|
 
 ## ETSI SOL001
 
