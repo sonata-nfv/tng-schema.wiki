@@ -110,4 +110,19 @@ virtual_links:
 
 ### ETSI SOL005
 
-#### 5.5.2.5 PnfdInfo
+#### 5.5.2.5 Type: PnfdInfo
+
+| Attribute name | Data type | Cardinality | Description |
+|----------|----------|-------------|--------------------------------------------------------------------------|
+| id | Identifier | 1 | Identifier of the onboarded individual PNF descriptor resource. This identifier is allocated by the NFVO. |
+| pnfdId | Identifier | 0..1 | This identifier, which is managed by the PNFD designer, identifies the PNFD in a globally unique way. It is copied from the PNFD content and shall be present after the PNFD content is on-boarded.
+| pnfdName | String | 0..1 | Name of the onboarded PNFD. This information is copied from the PNFD content and shall be
+present after the PNFD content is on-boarded.
+| pnfdVersion | Version | 0..1 | Version of the onboarded PNFD. This information is copied from the PNFD content and shall be present after the PNFD content is on-boarded.|
+| pnfdProvider | String | 0..1 | Provider of the onboarded PNFD. This information is copied from the PNFD content and shall be present after the PNFD content is onboarded.|
+| pnfdInvariantId | Identifier | 0..1 | Identifies a PNFD in a version independent manner. This attribute is invariant across versions of PNFD. See note.|
+| pnfdOnboardingState | PnfdOnboardingStateType | 1 | Onboarding state of the individual PNF descriptor resource.|
+| onboardingFailureDetails | ProblemDetails | 0..1 | Failure details of current onboarding procedure. See clause 4.3.5.3 for the details of "ProblemDetails" structure. It shall be present when the "pnfdOnboardingState" attribute is CREATED and the uploading or processing fails in the NFVO.| 
+| pnfdUsageState | PnfdUsageStateType | 1 | Usage state of the individual PNF descriptor resource.| 
+| userDefinedData | Object | 0..N | User defined data for the individual PNF descriptor resource. This attribute can be modified with the PATCH method.| 
+
