@@ -1,3 +1,5 @@
+## VNFD with PDUs
+
 This is an example of a VNFD which describes a PNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. PNF and CNNF schemas are currently developed in [Issue 79](https://github.com/sonata-nfv/tng-schema/issues/79).
 
 
@@ -78,3 +80,18 @@ virtual_links:
     dhcp: True
 
 ```
+
+## ETSI IFA014
+
+### 6.6 Information elements related to the PNFD
+
+
+
+## ETSI SOL001
+
+### 7.3 PNFD TOSCA Model
+
+
+## ETSI SOL005
+
+### 5.5.2.5 PnfdInfo
