@@ -1,4 +1,4 @@
-## VNFD with PDUs
+### VNFD with PDUs
 
 This is an example of a VNFD which describes a PNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. PNF and CNNF schemas are currently developed in [Issue 79](https://github.com/sonata-nfv/tng-schema/issues/79).
 
@@ -81,11 +81,11 @@ virtual_links:
 
 ```
 
-## ETSI IFA014
+### ETSI IFA014
 
-### 6.6 Information elements related to the PNFD
+#### 6.6 Information elements related to the PNFD
 
-PNF:
+##### PNF
 
 | Attribute | Qualifier | Cardinality | Content | Description |
 |-------|----------|----------|-------------|--------------------------------------------|
@@ -94,7 +94,7 @@ PNF:
 | version | M | 1 | Version Identifies the version of the PNFD.|
 | pnfExtCp | M | 1..N | PnfExtCpd | Specifies the characteristics of one or more connection points where to connect the PNF to a VL. See clause 6.6.4.|
 
-CP:
+##### PNF External CP
 
 | Attribute | Qualifier | Cardinality | Content | Description |
 |-------|----------|----------|-------------|--------------------------------------------|
@@ -103,11 +103,11 @@ CP:
 | cpRole | M | 0..1 | String | Identifies the role of the connection points corresponding to the CPD in the context of the traffic flow patterns in the VNF, PNF or NS. For example an NS with a tree flow pattern within the NS will have legal cpRoles of ROOT and LEAF.|
 | description | M | 0..1 | String | Provides human-readable information on the purpose of the connection point (e.g. connection point for control plane traffic).|
 
-## ETSI SOL001
+### ETSI SOL001
 
-### 7.3 PNFD TOSCA Model
+#### 7.3 PNFD TOSCA Model
 
 
-## ETSI SOL005
+### ETSI SOL005
 
-### 5.5.2.5 PnfdInfo
+#### 5.5.2.5 PnfdInfo
