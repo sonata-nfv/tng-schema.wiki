@@ -3,7 +3,6 @@ This is an example of a VNFD which describes a CNF. It is a living document to d
 ```yaml
 
 ---
----
 descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/function-descriptor/vnfd-schema.yml"
 
 vendor: "eu.5gtango"
