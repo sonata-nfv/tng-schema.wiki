@@ -113,7 +113,7 @@ virtual_links:
 #### 5.5.2.5 Type: PnfdInfo
 
 | Attribute name | Data type | Cardinality | Description |
-|----------|----------|-------------|--------------------------------------------------------------------------|
+|----------|----------|-------------|--------------------------------------------------------------|
 | id | Identifier | 1 | Identifier of the onboarded individual PNF descriptor resource. This identifier is allocated by the NFVO. |
 | pnfdId | Identifier | 0..1 | This identifier, which is managed by the PNFD designer, identifies the PNFD in a globally unique way. It is copied from the PNFD content and shall be present after the PNFD content is on-boarded.
 | pnfdName | String | 0..1 | Name of the onboarded PNFD. This information is copied from the PNFD content and shall be
