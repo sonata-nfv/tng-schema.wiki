@@ -1,4 +1,4 @@
-This is an example of a VNFD which describes a CNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. PNF and CNNF schemas are currently developed in [Issue 79](https://github.com/sonata-nfv/tng-schema/issues/79).
+This is an example of a VNFD which describes a CNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. PNF and CNF schemas are currently developed in [Issue 79](https://github.com/sonata-nfv/tng-schema/issues/79).
 
 ```yaml
 
@@ -41,7 +41,7 @@ connection_points:
     port: 443
   
 
-# CNNFs only use E-Tree links to map external ports to internal ports
+# CNFs only use E-Tree links to map external ports to internal ports
 virtual_links:
   - id: "http-link"
     connectivity_type: "E-Tree"
