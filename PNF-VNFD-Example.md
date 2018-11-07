@@ -81,7 +81,7 @@ virtual_links:
 
 ```
 
-### ETSI IFA014
+### ETSI IFA014 (Network Service Templates Specification)
 
 #### 6.6 Information elements related to the PNFD
 
@@ -103,12 +103,21 @@ virtual_links:
 | cpRole | M | 0..1 | String | Identifies the role of the connection points corresponding to the CPD in the context of the traffic flow patterns in the VNF, PNF or NS. For example an NS with a tree flow pattern within the NS will have legal cpRoles of ROOT and LEAF.|
 | description | M | 0..1 | String | Provides human-readable information on the purpose of the connection point (e.g. connection point for control plane traffic).|
 
-### ETSI SOL001
+### ETSI SOL001 (NFV Descriptors)
 
 #### 7.3 PNFD TOSCA Model
 
+| Name | Required | Type | Description |
+|-------|-----------|--------------|------------------|----------------------------------------------------|
+| descriptor_id	| yes | string | Identifier of this PNFD information element. It uniquely identifies the PNFD. The format will be defined in the data model specification phase. |
+| function_description | yes | string | Describes the PNF function. |
+| provider | yes | string | Identifies the provider of the PNFD. |
+| version | yes | string | Identifies the version of the PNFD. |
+| descriptor_invariant_id | yes | string | Identifier of this PNFD in a version independent manner. This attribute is invariant across versions of PNFD. |
+| name | yes | string | Name to identify the PNFD. |
+| geographical_location_info | no | TBD | Provides information about the geographical location (e.g. geographic coordinates or address of the building, ...) of the PNF. |
 
-### ETSI SOL005
+### ETSI SOL005 (Os-Ma-nfvo Reference Point)
 
 #### 5.5.2.5 Type: PnfdInfo
 
