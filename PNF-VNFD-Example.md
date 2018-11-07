@@ -161,4 +161,12 @@ present after the PNFD content is on-boarded.
         type:  TBD
         required: false
 ```
-
+````yaml
+  tosca.nodes.nfv.PnfExtCp:
+    derived_from: tosca.nodes.nfv.Cp
+    description: node definition of PnfExtCp.
+    requirements:
+      - external_virtual_link:
+          capability: tosca.capabilities.nfv.VirtualLinkable
+          relationship: tosca.relationships.nfv.VirtualLinksTo
+```
