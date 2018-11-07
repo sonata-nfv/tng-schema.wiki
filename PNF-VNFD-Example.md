@@ -103,20 +103,6 @@ virtual_links:
 | cpRole | M | 0..1 | String | Identifies the role of the connection points corresponding to the CPD in the context of the traffic flow patterns in the VNF, PNF or NS. For example an NS with a tree flow pattern within the NS will have legal cpRoles of ROOT and LEAF.|
 | description | M | 0..1 | String | Provides human-readable information on the purpose of the connection point (e.g. connection point for control plane traffic).|
 
-### ETSI SOL001 (NFV Descriptors)
-
-#### 7.3 PNFD TOSCA Model
-
-| Name | Required | Type | Description |
-|-------|--------------|------------------|----------------------------------------------------|
-| descriptor_id	| yes | string | Identifier of this PNFD information element. It uniquely identifies the PNFD. The format will be defined in the data model specification phase. |
-| function_description | yes | string | Describes the PNF function. |
-| provider | yes | string | Identifies the provider of the PNFD. |
-| version | yes | string | Identifies the version of the PNFD. |
-| descriptor_invariant_id | yes | string | Identifier of this PNFD in a version independent manner. This attribute is invariant across versions of PNFD. |
-| name | yes | string | Name to identify the PNFD. |
-| geographical_location_info | no | TBD | Provides information about the geographical location (e.g. geographic coordinates or address of the building, ...) of the PNF. |
-
 ### ETSI SOL005 (Os-Ma-nfvo Reference Point)
 
 #### 5.5.2.5 Type: PnfdInfo
@@ -134,4 +120,45 @@ present after the PNFD content is on-boarded.
 | onboardingFailureDetails | ProblemDetails | 0..1 | Failure details of current onboarding procedure. See clause 4.3.5.3 for the details of "ProblemDetails" structure. It shall be present when the "pnfdOnboardingState" attribute is CREATED and the uploading or processing fails in the NFVO.| 
 | pnfdUsageState | PnfdUsageStateType | 1 | Usage state of the individual PNF descriptor resource.| 
 | userDefinedData | Object | 0..N | User defined data for the individual PNF descriptor resource. This attribute can be modified with the PATCH method.| 
+
+### ETSI SOL001 (NFV Descriptors)
+
+#### 7.3 PNFD TOSCA Model
+
+| Name | Required | Type | Description |
+|-------|--------------|------------------|----------------------------------------------------|
+| descriptor_id	| yes | string | Identifier of this PNFD information element. It uniquely identifies the PNFD. The format will be defined in the data model specification phase. |
+| function_description | yes | string | Describes the PNF function. |
+| provider | yes | string | Identifies the provider of the PNFD. |
+| version | yes | string | Identifies the version of the PNFD. |
+| descriptor_invariant_id | yes | string | Identifier of this PNFD in a version independent manner. This attribute is invariant across versions of PNFD. |
+| name | yes | string | Name to identify the PNFD. |
+| geographical_location_info | no | TBD | Provides information about the geographical location (e.g. geographic coordinates or address of the building, ...) of the PNF. |
+
+```yaml
+  tosca.nodes.nfv.PNF:
+    derived_from: tosca.nodes.Root
+    properties: 
+      descriptor_id: # instead of pnfd_id
+        type: string # GUID
+        required: true
+      function_description:
+        type: string
+        required: true
+      provider:
+        type: string
+        required: true
+      version:
+        type: string
+        required: true
+      descriptor_invariant_id: # instead of pnfd-invariant-id
+        type: string # GUID
+        required: true
+      name:
+        type: string
+        required: true
+      geographical_location_info: 
+        type:  TBD
+        required: false
+```
 
