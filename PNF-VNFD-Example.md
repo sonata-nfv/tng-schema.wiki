@@ -108,7 +108,7 @@ virtual_links:
 #### 7.3 PNFD TOSCA Model
 
 | Name | Required | Type | Description |
-|-------|-----------|--------------|------------------|----------------------------------------------------|
+|-------|--------------|------------------|----------------------------------------------------|
 | descriptor_id	| yes | string | Identifier of this PNFD information element. It uniquely identifies the PNFD. The format will be defined in the data model specification phase. |
 | function_description | yes | string | Describes the PNF function. |
 | provider | yes | string | Identifies the provider of the PNFD. |
