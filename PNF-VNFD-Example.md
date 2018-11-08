@@ -24,6 +24,11 @@ physical_deployment_units:
     geographical_location_info: "Central Office 1234"
     vendor: "5gtango"
     version: "1.1"
+    resource_requirements: # This is very PNF specific...
+       throughput: 
+         mbps: 100
+       requests:
+         reqs: 100
     connection_points:
       - id: "input"
         interface: "eth0"
@@ -37,11 +42,6 @@ physical_deployment_units:
         protocol: "ipv4,ipv6"
         role: "service_output"
         description: "Output of the service"
-    resource_requirements: # PNF resource specifics...
-       throughput: 
-         mbps: 100
-       requests:
-         reqs: 100
 
   - id: "pdu01"
 
