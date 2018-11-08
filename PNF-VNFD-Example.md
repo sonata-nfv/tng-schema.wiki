@@ -37,7 +37,7 @@ physical_deployment_units:
         protocol: "ipv4,ipv6"
         role: "service_output"
         description: "Output of the service"
-    - resources # PNF specifics...
+    - resources: # PNF specifics...
         ??: X Mbps
         ??: X Req/s
 
