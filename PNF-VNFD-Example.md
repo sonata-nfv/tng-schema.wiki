@@ -112,7 +112,7 @@ virtual_links:
 |-------|----------|----------|-------------|--------------------------------------------------------------------------|
 | pnfdId | M | 1 | Identifier | Identifier of this Pnfd information element. It uniquely identifies the PNFD.|
 | provider | M | 1 | String | Identifies the provider of the PNFD.|
-| version | M | 1 | Version Identifies the version of the PNFD.|
+| version | M | 1 | Version | Identifies the version of the PNFD.|
 | pnfExtCp | M | 1..N | PnfExtCpd | Specifies the characteristics of one or more connection points where to connect the PNF to a VL. See clause 6.6.4.|
 
 ##### PNF External CP
