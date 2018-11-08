@@ -17,6 +17,27 @@ description: "A PNF example."
 
 # virtual deployment units inside the VNF
 physical_deployment_units:
+# Carlos Proposals (see sections below wrt ETSI documents)
+  - id: "pdu00"    
+    name "testing PDU"
+    description "this is a PDU for testing"
+    geographical_location_info "Central Office 1234"
+    provider "5gtango"
+    version "1.1"
+    connection_points:
+      - id: "input"
+        interface: "eth0"
+        type: "internal"
+        protocol "ipv4,ipv6"
+        role "service_input"
+        description "Input of the service"
+      - id: "output"
+        interface: "eth1"
+        type: "internal"
+        protocol "ipv4,ipv6"
+        role "service_output"
+        description "Output of the service"
+
   - id: "pdu01"
 
     # INPUTS NEEDED
