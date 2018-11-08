@@ -22,7 +22,7 @@ physical_deployment_units:
     name: "testing PDU"
     description: "This is a PDU for testing"
     geographical_location_info: "Central Office 1234"
-    provider: "5gtango"
+    vendor: "5gtango"
     version: "1.1"
     connection_points:
       - id: "input"
@@ -37,9 +37,11 @@ physical_deployment_units:
         protocol: "ipv4,ipv6"
         role: "service_output"
         description: "Output of the service"
-    - resources: # PNF specifics...
-        ??: X Mbps
-        ??: X Req/s
+    resource_requirements: # PNF resource specifics...
+       throughput: 
+         mbps: 100
+       requests:
+         reqs: 100
 
   - id: "pdu01"
 
