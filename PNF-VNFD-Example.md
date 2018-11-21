@@ -69,8 +69,35 @@ physical_deployment_units:
     #  - id: "output"
     #    interface: "ipv4"
     #    type: "internal"
-        
-        
+
+# Felipe:        
+  - id: "pdu02"
+    name: "my-cisco-router"
+    description: "This PNF represents a Cisco router CSR1000v"
+    geographical_location_info: "AthensNorth-room6-rack3-slot6"
+    vendor: "cisco"
+    version: "16.9"
+    model: "CSR1000v"       # Can be used in the name Field/version?
+    element_manager: "PFSM" # External entity that will configure the PNF. Can be a FSM with ansible / RESTCONF / NETCONF
+    resource_requirements:  # This is very PNF specific... Can be placed in the interfaces
+       throughput: 
+         mbps: 100
+       requests:
+         reqs: 100
+    connection_points:          # Related to RFC7223 -> https://tools.ietf.org/html/rfc7223#section-3
+      - id: "input"
+        interface: "Gi0/1"
+        type: "gigabitEthernet" # IANAifType -> https://www.iana.org/assignments/ianaiftype-mib/ianaiftype-mib
+        enabled: "True"
+        role: "service_input"   # Will be used for the element manager to apply rules
+        description: "Input of the service"
+      - id: "output"
+        interface: "Gi0/2"
+        type: "gigabitEthernet" # IANAifType -> https://www.iana.org/assignments/ianaiftype-mib/ianaiftype-mib
+        enabled: "True"
+        role: "service_output"
+        description: "Output of the service"        
+
 # Manuel: This should not change, no?
 connection_points:
   - id: "mgmt"
