@@ -71,10 +71,9 @@ physical_deployment_units:
     #    type: "internal"
 
 # Felipe:
-http://pseudo.co.de/ansible-cisco-csr1000v/
-http://anastarsha.com/automating-cisco-device-upgrades-with-ansible/
-https://networkop.co.uk/blog/2017/04/04/ansible-yang/
-    
+# http://pseudo.co.de/ansible-cisco-csr1000v/
+# http://anastarsha.com/automating-cisco-device-upgrades-with-ansible/
+# https://networkop.co.uk/blog/2017/04/04/ansible-yang/
   - id: "pdu02"
     name: "my-cisco-router"
     description: "This PNF represents a Cisco router CSR1000v"
