@@ -2,6 +2,92 @@
 
 This is an example of a VNFD which describes a PNF. It is a living document to define how such a descriptor should look like, so that we can create a schema for it. PNF and CNNF schemas are currently developed in [Issue 79](https://github.com/sonata-nfv/tng-schema/issues/79).
 
+#### Refactored, clean version
+
+Refactored, cleaned up VNFD example with a PDU. Using the suggestions from below.
+
+```yaml
+# the VNFD header doesn't change for PDUs
+descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/function-descriptor/vnfd-schema.yml"
+
+vendor: "eu.5gtango"
+name: "physical-test-vnf"
+version: "0.9"
+author: "5GTANGO Developer"
+description: "A PNF example."
+
+
+# this is the only new section
+physical_deployment_units:
+    # mandatory: info to identify the PDU and connect to it
+  - id: "pdu01"    
+    name: "cisco-router-CSR1000v"   # have the model in the name
+    address: "example.ip"           # simple info on how to connect to the PDU
+    port: 1234
+    
+    # optional: further useful but not critical info (which might not always be available)
+    vendor: "cisco"
+    version: "16.9"
+    description: "Example PDU, here, a Cisco Router"
+    geographical_location_info: "AthensNorth-room6-rack3-slot6"
+    element_manager: "PFSM"
+    performance:
+        throughput:         # predefined types like throughput, processing_delay
+            value: 100
+            unit: "mbps"    # unit may be any string like "mbps" or "reqs_per_sec"
+    
+    # mandatory: similar to VDU connection points. can we use those of PDUs as well?
+    connection_points:
+      - id: "mgmt"
+        interface: "ipv4"
+        type: "internal"
+        # optional: role, description
+      - id: "input"
+        interface: "ipv4"
+        type: "internal"
+      - id: "output"
+        interface: "ipv4"
+        type: "internal"
+        
+
+# remaining sections are the same for all VNFDs (indep. of VDU, CDU, or PDU)
+connection_points:
+  - id: "mgmt"
+    interface: "ipv4"
+    type: "management"
+  - id: "input"
+    interface: "ipv4"
+    type: "external"
+  - id: "output"
+    interface: "ipv4"
+    type: "external"
+    
+
+virtual_links:
+  - id: "mgmt"
+    connectivity_type: "E-LAN"
+    connection_points_reference:
+      - "pdu01:mgmt"
+      - "mgmt"
+    dhcp: True
+  - id: "input"
+    connectivity_type: "E-Line"
+    connection_points_reference:
+      - "pdu01:input"
+      - "input"
+    dhcp: True
+  - id: "output"
+    connectivity_type: "E-Line"
+    connection_points_reference:
+      - "pdu01:output"
+      - "output"
+    dhcp: True
+```
+
+
+#### Initial proposal
+
+Initial example with different suggestions.
 
 ```yaml
 
