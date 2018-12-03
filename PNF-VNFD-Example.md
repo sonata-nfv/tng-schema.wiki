@@ -21,16 +21,14 @@ description: "A PNF example."
 physical_deployment_units:
     # mandatory: info to identify the PDU and connect to it
   - id: "pdu01"    
-    name: "cisco-router-CSR1000v"   # have the model in the name
     address: "example.ip"           # simple info on how to connect to the PDU
     port: 1234
     
     # optional: further useful but not critical info (which might not always be available)
     vendor: "cisco"
     version: "16.9"
-    description: "Example PDU, here, a Cisco Router"
-    geographical_location_info: "AthensNorth-room6-rack3-slot6"
-    element_manager: "PFSM"
+    description: "cisco-router-CSR1000v"
+    geo_location: "AthensNorth-room6-rack3-slot6"
     performance:
         throughput:         # predefined types like throughput, processing_delay
             value: 100
