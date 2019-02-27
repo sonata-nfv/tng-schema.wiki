@@ -24,11 +24,14 @@ cloudnative_deployment_units:
       - id: "int-https"
         port: 443
     parameters:                 # (optional)
+        env:                    # In case of set environment variables to the containers
+          key1: valueA
+          key2: valueB
         k8s_deployment:
           key1: value2
         k8s_service:
-          keyA: valueB
-      
+          keyA: valueB    
+
 # VNF connection points to the outside world
 connection_points:
   - id: "http"
