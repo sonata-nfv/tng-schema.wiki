@@ -234,13 +234,16 @@ package_content:
     algorithm: "SHA-256"
     hash: "d0e7828293355a07c2dccaaa765c80b507e60e6167067c950dc2e6b0da0dbd8b"
     content-type: "application/vnd.5gtango.nsd"      # MIME type of file
+    tags:                                            # (optional) list
+      - "eu.5gtango"
+      - "etsi.osm"
+    testing_tags:
+      - some.test.tag
+      - some.other.test.tag
   - source: "scripts/scale/scale.sh"
     algorithm: "SHA-256"
     hash: "e0e7828293355a07c2dccaaa765c80b507e60e6167067c950dc2e6b0da0dbd8b"
     content-type: "text/x-shellscript"               # MIME type of file
-    tags:                                            # (optional) list
-      - "eu.5gtango"
-      - "etsi.osm"
   - source: "scripts/cloud_init/cloud_init.cfg"
     algorithm: "SHA-256"
     hash: "f0e7828293355a07c2dccaaa765c80b507e60e6167067c950dc2e6b0da0dbd8b"
@@ -257,6 +260,8 @@ package_content:
 ```
 
 Tags are entirely optional and will help to filter files for different target platforms (layering feature that is described at the beginning).
+
+Testing tags are also entirely optional and can be used to indicate which tests to be executed by the 5GTANGO V&V.
 
 #### Files: `*.ref`
 
