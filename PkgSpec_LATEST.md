@@ -321,11 +321,11 @@ The following list defines the 5GTANGO-specific MIME types.
 | 5GTANGO test descriptor                        | `application/vnd.5gtango.tstd`         |
 | 5GTANGO SLA descriptor                         | `application/vnd.5gtango.slad`         |
 | 5GTANGO runtime policy descriptor              | `application/vnd.5gtango.rpd`          |
-| 5GTANGO slice descriptor                       | `application/vnd.5gtango.sd`           |
+| 5GTANGO network slice template descriptor      | `application/vnd.5gtango.nstd`         |
 | OSM network service descriptor                 | `application/vnd.etsi.osm.nsd`         |
 | OSM virtual network function descriptor        | `application/vnd.etsi.osm.vnfd`        |
-| ONAP network service descriptor                 | `application/vnd.lf.onap.nsd`         |
-| ONAP virtual network function descriptor        | `application/vnd.lf.onap.vnfd`        |
+| ONAP network service descriptor                | `application/vnd.lf.onap.nsd`         |
+| ONAP virtual network function descriptor       | `application/vnd.lf.onap.vnfd`        |
 | ... to be continued ...                        | `application/vnd.YYY.XXX`              |
 
 They follow the convention to prefix vendor defined subtypes with `vnd.` (see [here](https://en.wikipedia.org/wiki/Media_type)).
