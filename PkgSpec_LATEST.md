@@ -319,6 +319,9 @@ The following list defines the 5GTANGO-specific MIME types.
 | 5GTANGO network service descriptor             | `application/vnd.5gtango.nsd`          |
 | 5GTANGO virtual network function descriptor    | `application/vnd.5gtango.vnfd`         |
 | 5GTANGO test descriptor                        | `application/vnd.5gtango.tstd`         |
+| 5GTANGO SLA descriptor                         | `application/vnd.5gtango.slad`         |
+| 5GTANGO runtime policy descriptor              | `application/vnd.5gtango.rpd`          |
+| 5GTANGO slice descriptor                       | `application/vnd.5gtango.sd`           |
 | OSM network service descriptor                 | `application/vnd.etsi.osm.nsd`         |
 | OSM virtual network function descriptor        | `application/vnd.etsi.osm.vnfd`        |
 | ONAP network service descriptor                 | `application/vnd.lf.onap.nsd`         |
