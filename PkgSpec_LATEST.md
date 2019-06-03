@@ -338,10 +338,15 @@ The following list defines possible tags to create package layers. It is just a 
 |---------------------------------|----------------------|
 | 5GTANGO specific files          | `eu.5gtango`         |
 | SONATA-NFV specific files       | `eu.sonata`          |
+| OSM specific files (put file in all OSM pkgs (VNF, NS))*              | `etsi.osm`           |
+| OSM specific files (put file in all OSM NS pkgs)*             | `etsi.osm.ns`           |
+| OSM specific files (put file in all OSM VNF pkgs)*              | `etsi.osm.vnf`           |
+| OSM specific files  (put in specific OSM pkg)*             | `etsi.osm.vnf.<file_name_of_vnfd>`           |
 | OSM specific files              | `etsi.osm`           |
 | ONAP specific files             | `lf.onap`            |
 | OpenBaton specific files        | `fokus.openbaton`    |
 
+*) Tagging allows to control in which package a file is packaged when native OSM packages are created.
 
 ## References
 
