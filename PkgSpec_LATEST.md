@@ -326,6 +326,7 @@ The following list defines the 5GTANGO-specific MIME types.
 | OSM virtual network function descriptor        | `application/vnd.etsi.osm.vnfd`        |
 | ONAP network service descriptor                | `application/vnd.lf.onap.nsd`         |
 | ONAP virtual network function descriptor       | `application/vnd.lf.onap.vnfd`        |
+| Indicates that the given folder should be zipped to turn it into a single file       | `application/vnd.folder.compressed.zip`        |
 | ... to be continued ...                        | `application/vnd.YYY.XXX`              |
 
 They follow the convention to prefix vendor defined subtypes with `vnd.` (see [here](https://en.wikipedia.org/wiki/Media_type)).
