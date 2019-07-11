@@ -324,6 +324,7 @@ The following list defines the 5GTANGO-specific MIME types.
 | 5GTANGO network slice template descriptor      | `application/vnd.5gtango.nstd`         |
 | OSM network service descriptor                 | `application/vnd.etsi.osm.nsd`         |
 | OSM virtual network function descriptor        | `application/vnd.etsi.osm.vnfd`        |
+| OSM original package (*.tar.gz)                 | `application/vnd.etsi.osm.package`         |
 | ONAP network service descriptor                | `application/vnd.lf.onap.nsd`         |
 | ONAP virtual network function descriptor       | `application/vnd.lf.onap.vnfd`        |
 | Indicates that the given folder should be zipped to turn it into a single file       | `application/vnd.folder.compressed.zip`        |
