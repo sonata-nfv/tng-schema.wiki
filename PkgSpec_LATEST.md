@@ -8,7 +8,7 @@ This page describes the package format used in 5GTANGO in a more technical way. 
 
 ## General Concepts of 5GTANGO Packages
 
-The following figure shows the general package concept as described in D2.2.
+The following figure shows the general package concept as described in [D2.2](https://5gtango.eu/project-outcomes/deliverables/2-uncategorised/31-d2-2-architecture-design.html).
 
 ![TANGO PACKAGE](img/tango-ns-packages.png)
 
@@ -298,7 +298,7 @@ hash: "z0e7828293355a07c2dccaaa765c80b507e60e6167067c950dc2e6b0da0dbd8b"
 access_token: "234kjh2348dsaf9"                    # (optional)
 ```
 
-Further details about the referencing concept are to be developed during the implementation of the packaging tool.
+Further details about the referencing concept are to be developed during the implementation of the [packaging tool](https://github.com/sonata-nfv/tng-sdk-package).
 
 ### 5GTANGO specific MIME types
 
